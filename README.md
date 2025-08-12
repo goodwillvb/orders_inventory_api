@@ -38,13 +38,13 @@ export WEBHOOK_SECRET=dev_secret
 uvicorn test_app:app --reload
 # open http://127.0.0.1:8000/docs
 
-Environment Variables
+## Environment Variables
 WEBHOOK_SECRET (required): HMAC key used to verify the webhook signature.
 
 (Dev helper) A /dev/sign endpoint is provided for local testing only; do not expose it in production.
 
 
-Endpoints
+## Endpoints
 Health
 GET /health → {"status":"OK! healthy"}
 
